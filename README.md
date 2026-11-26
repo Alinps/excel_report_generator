@@ -69,7 +69,7 @@ excel_report_generator/
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Alinps/excel_report_generator
 ```
 
 ### 2. Navigate to the project directory
